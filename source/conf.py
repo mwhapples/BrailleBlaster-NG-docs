@@ -17,7 +17,7 @@ release = '2026.2.1'
 extensions = ["myst_parser", "sphinx_rtd_theme"]
 
 templates_path = ['_templates']
-exclude_patterns = []
+exclude_patterns = ['command_line.md']
 
 
 
